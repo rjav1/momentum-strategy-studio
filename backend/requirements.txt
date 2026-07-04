@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+yfinance
+requests
+pandas
+numpy
+matplotlib
+mplfinance
+ta
+scikit-learn
+plotly
+kaleido 
